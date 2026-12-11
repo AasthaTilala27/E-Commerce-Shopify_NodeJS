@@ -124,7 +124,7 @@ Screenshots of the different sections of the Shopify E-Commerce Website are prov
 
 The home page provides an attractive introduction to the website with product sections and navigation.
 
-![Home Page](screenshots/home.png)
+![Home Page](Frontend/screenshots/home.png)
 
 ---
 
@@ -132,7 +132,7 @@ The home page provides an attractive introduction to the website with product se
 
 Displays the available products in an organized and user-friendly layout.
 
-![Product Catalog](screenshots/catalog.png)
+![Product Catalog](Frontend/screenshots/catalog.png)
 
 ---
 
@@ -140,7 +140,7 @@ Displays the available products in an organized and user-friendly layout.
 
 Allows users to explore different product collections.
 
-![Collection Page](screenshots/collection.png)
+![Collection Page](Frontend/screenshots/collection.png)
 
 ---
 
@@ -148,7 +148,7 @@ Allows users to explore different product collections.
 
 Displays products featured in the sale section.
 
-![Sale Page](screenshots/sale.png)
+![Sale Page](Frontend/screenshots/sale.png)
 
 ---
 
@@ -156,7 +156,7 @@ Displays products featured in the sale section.
 
 Provides a dedicated interface for the shopping cart.
 
-![Shopping Cart](screenshots/aboutus.png)
+![About Us](Frontend/screenshots/aboutus.png)
 
 ---
 
@@ -164,7 +164,7 @@ Provides a dedicated interface for the shopping cart.
 
 The Admin Panel provides a form interface to enter and submit new product information.
 
-![Admin Add Product](screenshots/account.png)
+![Account Page](Frontend/screenshots/account.png)
 
 ---
 
